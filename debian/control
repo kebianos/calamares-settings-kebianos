@@ -9,5 +9,5 @@ Homepage: https://github.com/kebianos/calamares-settings-kebianos
 
 Package: calamares-settings-kebianos
 Architecture: all
-Depends: ${misc:Depends},
+Depends: ${misc:Depends}, calamares
 Description: Configuracion de calamares para KebianOS

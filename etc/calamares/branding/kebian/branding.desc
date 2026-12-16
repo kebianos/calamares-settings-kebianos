@@ -9,10 +9,10 @@ windowPlacement: center
 strings:
     productName:         KebianOS GNU/Linux
     shortProductName:    KebianOS
-    version:             1.1
-    shortVersion:        1.1
-    versionedName:       KebianOS 1.1
-    shortVersionedName:  KebianOS 1.1
+    version:             0.0.1
+    shortVersion:        0.0.1
+    versionedName:       KebianOS 0.0.1
+    shortVersionedName:  KebianOS 0.0.1
     bootloaderEntryName: KebianOS
     productUrl:          https://kebianos.github.io/
     supportUrl:          https://kebianos.github.io/
