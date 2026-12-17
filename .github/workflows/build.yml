@@ -44,7 +44,7 @@ jobs:
           make build
 
       - name: Guardar resultados
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: compiled-apps
           path: |
