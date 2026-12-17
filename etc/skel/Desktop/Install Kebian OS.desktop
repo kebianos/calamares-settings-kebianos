@@ -1,7 +1,7 @@
 [Desktop Entry]
 Comment[es_MX]=
 Comment=
-Exec=calamares
+Exec=sudo calamares
 GenericName[es_MX]=Install Kebian OS with Calamares
 GenericName=Install Kebian OS with Calamares
 Icon=/etc/calamares/branding/kebian/logo.png

@@ -19,7 +19,7 @@ jobs:
       image: debian:13
 
     steps:
-      # Descargar el código fuente
+      # Descargar el repositorio
       - name: Descargar repositorio
         uses: actions/checkout@v5
 
@@ -38,14 +38,14 @@ jobs:
             cmake \
             pkg-config
 
-      # Mostrar información del entorno
+      # Información del entorno
       - name: Información del sistema
         run: |
           cat /etc/debian_version
           gcc --version
           dpkg --print-architecture
 
-      # Compilar el proyecto
+      # Compilar el paquete
       - name: Compilar paquete
         run: |
           make build
@@ -63,7 +63,7 @@ jobs:
           echo "Paquetes encontrados:"
           ls -lah artifacts
 
-          if ! compgen -G "artifacts/*.deb" > /dev/null; then
+          if [ -z "$(find artifacts -maxdepth 1 -type f -name '*.deb' -print -quit)" ]; then
             echo "::error::No se encontraron paquetes DEB"
             exit 1
           fi
