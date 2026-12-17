@@ -1,3 +1,9 @@
+calamares-settings-kebianos (2026.12.17+kebianos0.0.2-4) stable; urgency=high
+
+  * Se añadieron los scripts faltantes para la instalacion
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 17 2026 16:10:00 -0500
+
 calamares-settings-kebianos (2026.12.17+kebianos0.0.2-3) stable; urgency=high
 
   * Se añadio "sudo" a el desktop de escritorio de el instalador
