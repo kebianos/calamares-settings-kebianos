@@ -10,7 +10,7 @@ on:
 
 jobs:
   build:
-    name: Compilar en Debian 13
+    name: Compilar paquetes Debian
     runs-on: ubuntu-latest
 
     container:
@@ -18,36 +18,38 @@ jobs:
 
     steps:
       - name: Descargar repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - name: Preparar entorno
+      - name: Instalar dependencias
         run: |
           apt-get update
           apt-get install -y \
             build-essential \
-            cmake \
-            git \
-            pkg-config \
             devscripts \
             debhelper \
+            dpkg-dev \
             fakeroot \
-            dpkg-dev
+            git \
+            cmake \
+            pkg-config
 
-      - name: Mostrar entorno
-        run: |
-          cat /etc/debian_version
-          gcc --version
-          dpkg --print-architecture
-
-      - name: Compilar
+      - name: Compilar paquete
         run: |
           make build
 
-      - name: Guardar resultados
-        uses: actions/upload-artifact@v5
+      - name: Recopilar paquetes
+        run: |
+          mkdir -p artifacts
+
+          find .. -maxdepth 1 -type f \
+            \( -name "*.deb" -o -name "*.changes" -o -name "*.buildinfo" \) \
+            -exec cp -t artifacts {} +
+
+          ls -lah artifacts
+
+      - name: Descargar paquetes
+        uses: actions/upload-artifact@v6
         with:
-          name: compiled-apps
-          path: |
-            build/
-            dist/
-          if-no-files-found: ignore
+          name: debian-packages
+          path: artifacts/*
+          if-no-files-found: error
