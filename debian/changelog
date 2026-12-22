@@ -1,3 +1,9 @@
+calamares-settings-kebianos (2026.21.12+kebianos1.0.2-5) stable; urgency=medium
+
+  * Se añadio un postrm para eliminar archivos que quedaban en el sistema final "etc/skel/.config/kwalletrc" y "/etc/skel/Desktop/install.desktop"
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 21 Dec 2026 12:00:00 -0500
+
 calamares-settings-kebianos (2026.12.17+kebianos0.0.2-4) stable; urgency=high
 
   * Se añadieron los scripts faltantes para la instalacion
@@ -8,7 +14,7 @@ calamares-settings-kebianos (2026.12.17+kebianos0.0.2-3) stable; urgency=high
 
   * Se añadio "sudo" a el desktop de escritorio de el instalador
 
- -- Daniel <danny.mg302@gmail.com  Thu, 17 Dec 2026 14:11:00 -0500
+ -- Daniel <danny.mg302@gmail.com>  Thu, 17 Dec 2026 14:11:00 -0500
 
 calamares-settings-kebianos (2026.12.15+kebianos0.0.2-2) stable; urgency=medium
 

@@ -1,0 +1,4 @@
+#!/bin/bash
+
+rm /etc/.config/kwalletrc \
+    /etc/skel/Desktop/install.desktop 
