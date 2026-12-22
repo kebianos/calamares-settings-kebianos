@@ -3,11 +3,5 @@
 
 set -e
 
-case "$1" in
-    remove|purge)
-        rm -f /etc/.config/kwalletrc
-        rm -f /etc/skel/Desktop/install.desktop
-        ;;
-esac
-
-exit 0
+rm -f /etc/skel/Desktop/install.desktop
+rm -f /etc/.config/kwalletrc
