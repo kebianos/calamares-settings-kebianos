@@ -1,3 +1,9 @@
+calamares-settings-kebianos (2026.21.12+kebianos1.0.2-6) stable; urgency=medium
+
+  * postrm arreglado
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 21 Dec 2026 11:56:00 -0500
+
 calamares-settings-kebianos (2026.21.12+kebianos1.0.2-5) stable; urgency=medium
 
   * Se añadio un postrm para eliminar archivos que quedaban en el sistema final "etc/skel/.config/kwalletrc" y "/etc/skel/Desktop/install.desktop"
