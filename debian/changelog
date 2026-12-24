@@ -1,3 +1,9 @@
+calamares-settings-kebianos (2026.12.24+kebianos1.0.2-9) stable; urgency=medium
+
+  * Arreglo de postrm, modificacion de archivo kwalletrc arreglado y eliminacion de cualquier archivo en desktop
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 24 Dec 2026 02:42:00 -0500
+
 calamares-settings-kebianos (2026.12.23+kebianos1.0.2-8) stable; urgency=medium
 
   * Cat añadido para modificar el archivo de kwalletrc para habilitarlo en el sistema instalado

@@ -1,13 +1,12 @@
 #!/bin/bash
 set -e
 
-rm -f /etc/skel/Desktop/install.desktop
-
-mkdir -p /etc/skel/.config
-
-cat > /etc/skel/.config/kwalletrc << 'CONF'
+case "$1" in
+	remove|purge)
+		rm -rf /etc/skel/Desktop/*
+		cat > /etc/skel/.config/kwalletrc << 'CNF'
+[Wallet]
 First Use=false
 Enabled=true
-CONF
-
-exit 0
+CNF
+		exit 0
