@@ -1,12 +1,15 @@
 #!/bin/bash
 set -e
 
+BIN=/usr/bin
+SHARE=/usr/share
 case "$1" in
 	remove|purge)
-		rm -rf /etc/skel/Desktop/*
-		cat > /etc/skel/.config/kwalletrc << 'CNF'
-[Wallet]
-First Use=false
-Enabled=true
-CNF
-		exit 0
+		rm -rf /etc/calamares
+		rm -rf /etc/xdg/calamares
+		rm -rf $BIN/add-calamares-desktop-icon $BIN/calamares-install-debian $BIN/kebian-autodefrag.sh $BIN/kwalletrc $BIN/update-system.sh
+		rm -rf /usr/lib/calamares
+		rm -rf /usr/share/applications/install.desktop
+		rm -rf $SHARE/calamares $SHARE/doc/calamares-settings-debian $SHARE/glib-2.0/schemas/96_calamares* $SHARE/litian/overrides/calamares* $SHARE/pixmaps/install-debian*
+		;;
+esac

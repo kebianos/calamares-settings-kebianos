@@ -1,0 +1,14 @@
+#!/bin/bash
+
+USER=$(xdg-user-dir)
+DESKTOP=$(xdg-user-dir DESKTOP)
+
+BOOT=$(grep -o "boot=live" /proc/cmdline)
+
+if grep -o "boot=live" /proc/cmdline; then
+	echo "Es live, Comenzando configuracion"
+	cp /usr/share/applications/install.desktop $DESKTOP
+	chmod +x $DESKTOP/install.desktop
+	cp /usr/bin/kwalletrc $USER/.config
+else echo "No es live, no se inicia nada"
+fi

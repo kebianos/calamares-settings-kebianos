@@ -1,3 +1,16 @@
+calamares-settings-kebianos (2026.12.24+kebianos1.0.2-12) stable; urgency=high
+
+  * Se modifico el postrm.
+  * Se añadio el scritp que añade los archivos de .desktop y kwalletrc en /etc/xdg/autostar para que no queden en el sistema instalado.
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 24 Dec 2026 16:15:00 -0500
+
+calamares-settings-kebianos (2026.12.25+kebianos1.0.2-10) stable; urgency=high
+
+  * Correccion de scritp postrm en linea 13, error de cierre sintactico
+
+ -- Daniel <danny.mg302@gmail.com>  Thu, 24 Dec 2026 13:32:00 -0500
+
 calamares-settings-kebianos (2026.12.24+kebianos1.0.2-9) stable; urgency=medium
 
   * Arreglo de postrm, modificacion de archivo kwalletrc arreglado y eliminacion de cualquier archivo en desktop
