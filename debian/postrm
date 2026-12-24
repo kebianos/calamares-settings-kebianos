@@ -1,7 +1,13 @@
-
 #!/bin/bash
-
 set -e
 
 rm -f /etc/skel/Desktop/install.desktop
-rm -f /etc/.config/kwalletrc
+
+mkdir -p /etc/skel/.config
+
+cat > /etc/skel/.config/kwalletrc << 'CONF'
+First Use=false
+Enabled=true
+CONF
+
+exit 0
