@@ -20,4 +20,4 @@ install:
 
 simulated: 
 	make build
-	apt install -s ./kebianos*.deb
+	apt install -s ./*.deb
