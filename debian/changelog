@@ -5,7 +5,7 @@ calamares-settings-kebianos (2026.12.24+kebianos1.0.2-12) stable; urgency=high
 
  -- Daniel <danny.mg302@gmail.com>  Thu, 24 Dec 2026 16:15:00 -0500
 
-calamares-settings-kebianos (2026.12.25+kebianos1.0.2-10) stable; urgency=high
+calamares-settings-kebianos (2026.12.24+kebianos1.0.2-10) stable; urgency=high
 
   * Correccion de scritp postrm en linea 13, error de cierre sintactico
 
